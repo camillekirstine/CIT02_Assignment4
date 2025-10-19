@@ -1,0 +1,67 @@
+/.idea/
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+out/
+
+# Rider/IDE-specific
+.idea/
+*.iml
+
+# NuGet packages
+*.nupkg
+packages/
+# Restore only on build server
+# *.nupkg files will be generated for your own libraries
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+
+# EF Core migrations snapshot (optional, only if you want to ignore them)
+Migrations/
+
+# Secrets
+global.json
+appsettings.Development.json
+appsettings.Local.json
+.env
+*.secret.json
+
+# Publish output
+publish/
+wwwroot/
+
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+CIT02_Assignment4_Partll.sln.DotSettings.user
+
+# MacOS / Linux files
+.DS_Store
+Thumbs.db
